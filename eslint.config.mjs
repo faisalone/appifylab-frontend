@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Copied static template assets (vendor/minified files).
+    "public/assets/**",
   ]),
 ]);
 
